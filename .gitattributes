@@ -1,0 +1,15 @@
+﻿# Ensure consistent line endings
+* text=auto eol=lf
+
+# Treat PHP files as text
+*.php text
+
+# Mark images as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+# Merge strategy for lock files
+composer.lock merge=union
+package-lock.json merge=union

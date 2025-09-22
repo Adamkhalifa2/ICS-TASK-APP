@@ -1,0 +1,27 @@
+﻿# Composer dependencies
+/vendor/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs and cache
+*.log
+/cache/
+/storage/
+/tmp/
+
+# PHPUnit result cache
+.phpunit.result.cache
+
+# Node dependencies (if frontend exists)
+node_modules/
+
+# IDE/editor configs
+/.idea/
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

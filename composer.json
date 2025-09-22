@@ -1,0 +1,57 @@
+{
+    "name": "ics/task-app",
+    "description": "ICS Task App with Email Verification and Coursework Features",
+    "type": "project",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        
+        {
+            "name": "Adamkhalifa2",
+            "email": "157125288+Adamkhalifa2@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "greew/oauth2-azure-provider": "^2.0",
+        "hayageek/oauth2-yahoo": "^2.0",
+        "league/oauth2-google": "^4.0",
+        "monolog/monolog": "^3.9",
+        "phpmailer/phpmailer": "^6.10",
+        "stevenmaguire/oauth2-microsoft": "^2.2",
+        "symfony/var-dumper": "^7.3",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "squizlabs/php_codesniffer": "^4.0",
+        "phpstan/phpstan": "^1.0",
+        "phpdocumentor/reflection-docblock": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "ICS\\TaskApp\\": "src/",
+            "ICS\\TaskApp\\Tables\\": "Tables/",
+            "ICS\\TaskApp\\Forms\\": "Forms/",
+            "Ics\\IcsTaskApp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ICS\\TaskApp\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs": "phpcs --standard=PSR12 src/",
+        "cs-fix": "phpcbf --standard=PSR12 src/",
+        "analyze": "phpstan analyze src/ --level=5"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

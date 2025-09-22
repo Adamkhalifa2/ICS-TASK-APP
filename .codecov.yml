@@ -1,0 +1,15 @@
+﻿# Codecov configuration for ICS Task App
+
+coverage:
+  precision: 2
+  round: down
+  range: "70..100"
+
+comment:
+  layout: "reach, diff, flags, files"
+  behavior: default
+
+ignore:
+  - "vendor"
+  - "tests"
+  - "docs"

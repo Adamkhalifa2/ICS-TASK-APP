@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<phpdoc>
+    <title>ICS Task App Documentation</title>
+
+    <!-- Where phpDocumentor should look for source code -->
+    <paths>
+        <directory>src</directory>
+        <directory>public</directory>
+    </paths>
+
+    <!-- Where the generated documentation should be written -->
+    <output>
+        <directory>docs/api</directory>
+    </output>
+
+    <!-- Ignore files or folders -->
+    <ignore hidden="true" symlinks="true">
+        <directory>vendor</directory>
+        <directory>tests</directory>
+    </ignore>
+
+    <!-- Which output format to generate -->
+    <transformations>
+        <template name="clean" />
+    </transformations>
+</phpdoc>

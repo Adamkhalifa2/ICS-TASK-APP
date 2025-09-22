@@ -1,0 +1,69 @@
+
+[2025-09-21 16:50:54] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer: invalid_client
+
+[2025-09-21 16:50:56] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - Basic mail() failed
+[2025-09-21 17:06:34] TO: adam.ndiema@eldoret.novapioneer.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer: SMTP Error: Could not authenticate.
+
+[2025-09-21 18:16:58] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ERROR - PHPMailer: SMTP Error: Could not authenticate.
+
+[2025-09-21 17:22:57] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer: SMTP Error: Could not authenticate.
+
+[2025-09-21 17:26:48] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer: SMTP Error: Could not authenticate.
+[2025-09-21 17:42:47] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ATTEMPTING: PHPMailer
+[2025-09-21 17:42:47] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP ffacd0b85a97d-3ee07407aebsm16658234f8f.14 - gsmtp
+
+[2025-09-21 17:42:47] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: EHLO localhost
+
+[2025-09-21 17:42:48] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [197.139.46.5]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[2025-09-21 17:42:48] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: STARTTLS
+
+[2025-09-21 17:42:48] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[2025-09-21 17:42:48] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: EHLO localhost
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [197.139.46.5]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: AUTH LOGIN
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: [credentials hidden]
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: [credentials hidden]
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3ee07407aebsm16658234f8f.14 - gsmtp
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3ee07407aebsm16658234f8f.14 - gsmtp
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SMTP Error: Could not authenticate.
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 1: CLIENT -> SERVER: QUIT
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SERVER -> CLIENT: 221 2.0.0 closing connection ffacd0b85a97d-3ee07407aebsm16658234f8f.14 - gsmtp
+
+[2025-09-21 17:42:49] TO: DEBUG | SUBJECT: PHPMailer | STATUS: Level 2: SMTP Error: Could not authenticate.
+[2025-09-21 17:42:49] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer Error: SMTP Error: Could not authenticate. | ErrorInfo: SMTP Error: Could not authenticate.
+[2025-09-21 17:44:45] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ATTEMPTING: PHPMailer
+[2025-09-21 17:44:45] TO: Ndiemaadam@gmail.com | SUBJECT: Welcome to ICS 2.2! Account Verification | STATUS: ERROR - PHPMailer Error: SMTP configuration is incomplete
+[2025-09-21 19:45:47] TO: adam.ndiema@eldoret.novapioneer.com | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ATTEMPTING: SendMail class
+[2025-09-21 19:45:58] TO: adam.ndiema@eldoret.novapioneer.com | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ERROR - Mailer Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: No such host is known. 
+[2025-09-21 19:48:59] TO: adam.ndiema@strathmore.edu | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ATTEMPTING: SendMail class
+[2025-09-21 19:49:01] TO: adam.ndiema@strathmore.edu | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ERROR - Mailer Error: SMTP Error: Could not authenticate.
+[2025-09-21 19:59:26] TO: adam.ndiema@eldoret.novapioneer.com | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: ATTEMPTING: SendMail class
+[2025-09-21 19:59:30] TO: adam.ndiema@eldoret.novapioneer.com | SUBJECT: Welcome to ICS 2.2 Task App! Account Verification | STATUS: SUCCESS - Mail sent successfully
